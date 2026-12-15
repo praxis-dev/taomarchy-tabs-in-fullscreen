@@ -1,4 +1,4 @@
-# omarchy-tabs-in-fullscreen
+# taomarchy-tabs-in-fullscreen
 
 A browser put in fullscreen with the Omarchy key (SUPER + F) keeps its tabs
 and address bar.
@@ -22,11 +22,11 @@ Clone the repository, then add the line below to `~/.config/hypr/bindings.lua`,
 after any line that changes the SUPER + F key:
 
 ```bash
-git clone https://github.com/praxis-dev/omarchy-tabs-in-fullscreen ~/.local/share/omarchy-tabs-in-fullscreen
+git clone https://github.com/praxis-dev/taomarchy-tabs-in-fullscreen ~/.local/share/taomarchy-tabs-in-fullscreen
 ```
 
 ```lua
-dofile(os.getenv("HOME") .. "/.local/share/omarchy-tabs-in-fullscreen/tabs-in-fullscreen.lua")
+dofile(os.getenv("HOME") .. "/.local/share/taomarchy-tabs-in-fullscreen/tabs-in-fullscreen.lua")
 ```
 
 Then apply and check:

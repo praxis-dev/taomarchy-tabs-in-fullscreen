@@ -1,4 +1,4 @@
-# omarchy-tabs-in-fullscreen
+# taomarchy-tabs-in-fullscreen
 
 Public, open source, part of taomarchy (interface tweaks for Omarchy). Keep
 every detail of a real setup out of code, tests, commits and the README: no
