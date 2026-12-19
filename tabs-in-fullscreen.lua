@@ -32,7 +32,9 @@ local function bar_always_visible_loaded()
   end
   local found = false
   for line in file:lines() do
-    if line:match("^%s*dofile") and line:match("bar%-always%-visible") then
+    -- Any line that is not a comment: the result of the dofile may be kept
+    -- in a variable ("local bar = dofile(...)") to change its settings.
+    if not line:match("^%s*%-%-") and line:match("dofile") and line:match("bar%-always%-visible") then
       found = true
       break
     end
